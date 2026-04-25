@@ -60,4 +60,4 @@ See [`schema/`](schema/) for CREATE TABLE statements and sample seed data.
 
 ## Contact
 
-[LinkedIn]([https://linkedin.com/in/your-profile](https://www.linkedin.com/in/tnguyen2042/)) · tnguyen2042@gmail.com
+[LinkedIn](https://www.linkedin.com/in/tnguyen2042/)
